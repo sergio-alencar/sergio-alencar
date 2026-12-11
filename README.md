@@ -40,11 +40,11 @@
 <!-- LANGUAGES:START -->
 ## Most used languages
 
-- 🔷 **TypeScript** – 75%
-- 🎨 **CSS** – 8%
+- 🔷 **TypeScript** – 76%
+- 🎨 **CSS** – 7%
 - 📄 **HTML** – 7%
 - 🟨 **JavaScript** – 6%
 - 🎯 **C#** – 2%
+- 📌 **PLpgSQL** – 1%
 - 🐍 **Python** – 1%
-- 📦 **Others** – 1%
 <!-- LANGUAGES:END -->
